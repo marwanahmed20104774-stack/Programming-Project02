@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المشروع البحثي | البرمجة والذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">الصف الثاني الثانوي - البكالوريا المصرية 2026 / 2027</span>
+      <h1 id="projectTitle">الذكاء الاصطناعي بين الفائدة والمسؤولية</h1>
+      <p id="researchQuestion">السؤال البحثي: كيف يمكن توظيف تطبيقات الذكاء الاصطناعي في التعليم والخدمات مع ضمان الخصوصية والعدالة؟</p>
+      <div class="actions">
+        <button id="editBtn" class="btn primary">تعديل العنوان والأسماء</button>
+        <button id="saveBtn" class="btn success hidden">حفظ التعديلات</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- قسم الفريق والمحاور الخمسة -->
+    <section class="section">
+      <h2>فريق العمل والمحاور الخمسة</h2>
+      <div class="grid" id="teamGrid">
+        <div class="card">
+          <span class="role">الطالب الأول • المحور التقني</span>
+          <h3 class="student-name" contenteditable="false">اسم الطالب الأول</h3>
+          <p>التطور التقني للذكاء الاصطناعي وحدود قدراته الحالية.</p>
+          <select class="status-select">
+            <option>قيد التخطيط</option>
+            <option>جاري البحث</option>
+            <option>مكتمل ✅</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <span class="role">الطالب الثاني • محور التطبيقات</span>
+          <h3 class="student-name" contenteditable="false">اسم الطالب الثاني</h3>
+          <p>التطبيقات العملية في الصحة والتعليم والنقل وشروط استخدامها.</p>
+          <select class="status-select">
+            <option>قيد التخطيط</option>
+            <option>جاري البحث</option>
+            <option>مكتمل ✅</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <span class="role">الطالب الثالث • المحور الاقتصادي</span>
+          <h3 class="student-name" contenteditable="false">اسم الطالب الثالث</h3>
+          <p>التأثير على الصناعة والمال وسوق العمل والوظائف المستقبلية.</p>
+          <select class="status-select">
+            <option>قيد التخطيط</option>
+            <option>جاري البحث</option>
+            <option>مكتمل ✅</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <span class="role">الطالب الرابع • المحور الأخلاقي</span>
+          <h3 class="student-name" contenteditable="false">اسم الطالب الرابع</h3>
+          <p>التحيز الخوارزمي، حماية الخصوصية، والشفافية.</p>
+          <select class="status-select">
+            <option>قيد التخطيط</option>
+            <option>جاري البحث</option>
+            <option>مكتمل ✅</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <span class="role">الطالب الخامس • المحور القانوني</span>
+          <h3 class="student-name" contenteditable="false">اسم الطالب الخامس</h3>
+          <p>التشريعات والمبادئ المنظمة ونقاط القصور الحالية.</p>
+          <select class="status-select">
+            <option>قيد التخطيط</option>
+            <option>جاري البحث</option>
+            <option>مكتمل ✅</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الجلسات الإشرافية الـ 6 -->
+    <section class="section">
+      <h2>متابعة الجلسات الإشرافية (6 مراحل)</h2>
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill" style="width: 0%">0%</div>
+      </div>
+      <div class="checklist" id="sessionsList">
+        <label><input type="checkbox" class="session-cb" /> المرحلة 1: تحديد المشكلة وصياغة السؤال البحثي</label>
+        <label><input type="checkbox" class="session-cb" /> المرحلة 2: توزيع الأدوار وجمع المراجع الأولية</label>
+        <label><input type="checkbox" class="session-cb" /> المرحلة 3: إعداد المسودة الأولى للمحاور الخمسة</label>
+        <label><input type="checkbox" class="session-cb" /> المرحلة 4: تنفيذ النموذج التطبيقي / الاستبيان</label>
+        <label><input type="checkbox" class="session-cb" /> المرحلة 5: المراجعة اللغوية والتنسيق (3000 - 5000 كلمة)</label>
+        <label><input type="checkbox" class="session-cb" /> المرحلة 6: التسليم النهائي والعرض التقديمي</label>
+      </div>
+    </section>
+
+    <!-- قسم الاستبيان التفاعلي -->
+    <section class="section">
+      <h2>استبيان تجريبي لدعم البحث</h2>
+      <p>هل ترى أن استخدام الذكاء الاصطناعي في التعليم يزيد من كفاءة التعلم؟</p>
+      <div class="poll-buttons">
+        <button class="btn option-btn" data-choice="yes">نعم، وبقوة</button>
+        <button class="btn option-btn" data-choice="neutral">بشروط وضوابط</button>
+        <button class="btn option-btn" data-choice="no">لا أوافق</button>
+      </div>
+      <div id="pollResults" class="poll-results"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
